@@ -1,0 +1,3 @@
+class Elem {
+    static body =
+}
